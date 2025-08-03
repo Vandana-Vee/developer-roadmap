@@ -154,3 +154,9 @@ git clone --depth=1 https://github.com/kamranahmedse/developer-roadmap.git
 ## License
 
 Have a look at the [license file](./license) for details
+<<<<<<< Updated upstream
+## adding again to check if conflicts arise.
+=======
+
+## Adding content for git practice.
+>>>>>>> Stashed changes
